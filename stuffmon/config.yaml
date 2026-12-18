@@ -1,5 +1,5 @@
 name: StuffMon
-version: "1.2.0"
+version: "1.2.1"
 slug: stuffmon
 description: Track purchases, warranties, locations and printable QR labels.
 url: https://github.com/stevepoo42-prog/Home-Assistant-Stuff-Database
